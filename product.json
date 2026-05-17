@@ -1,0 +1,164 @@
+{
+    "woo_product_id": 21235,
+    "name": "Musgo sintético verde 1x1",
+    "slug": "musgo-sintetico-verde-1x1",
+    "product_type": "simple",
+    "status": "publish",
+    "description": "<p>Tamaño: 100 cm altura x 100 cm ancho x 100 cm alto x 2 cm grosor</p>\n<p>Composición: sintético</p>\n<p>Fácil de cortar y moldear</p>\n",
+    "short_description": "<p>Musgo artificial sintético, ideal para la confección de jardines verticales, cubrir cualquier superficie e incluso jardineras</p>\n",
+    "sku": "Y0159",
+    "price": "28.80",
+    "sale_price": "",
+    "total_sales": 0,
+    "tax_class": "",
+    "stock_quantity": null,
+    "weight": "",
+    "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+    },
+    "parent_id": 0,
+    "categories": [
+        {
+            "id": 648,
+            "name": "Decoración",
+            "slug": "decoracion"
+        },
+        {
+            "id": 751,
+            "name": "Jardines verticales artificiales",
+            "slug": "jardines-verticales-artificiales"
+        },
+        {
+            "id": 750,
+            "name": "Plantas artificiales",
+            "slug": "plantas-artificiales"
+        }
+    ],
+    "tags": [
+        {
+            "id": 1263,
+            "name": "Composiciones jardín vertical",
+            "slug": "composiciones-jardin-vertical"
+        },
+        {
+            "id": 439,
+            "name": "Pared vegetal artificial",
+            "slug": "pared-vegetal-artificial"
+        }
+    ],
+    "images": [
+        {
+            "id": 34587,
+            "date_created": "2022-04-26T16:12:44",
+            "date_created_gmt": "2022-04-26T16:12:44",
+            "date_modified": "2022-04-26T16:13:44",
+            "date_modified_gmt": "2022-04-26T16:13:44",
+            "src": "https://mundoenverde.com/wp-content/uploads/2022/03/Musgo-sintetico-artificial.jpg",
+            "name": "Musgo sintetico artificial",
+            "alt": "Musgo sintético artificial"
+        },
+        {
+            "id": 34586,
+            "date_created": "2022-04-26T16:12:41",
+            "date_created_gmt": "2022-04-26T16:12:41",
+            "date_modified": "2022-04-26T16:13:54",
+            "date_modified_gmt": "2022-04-26T16:13:54",
+            "src": "https://mundoenverde.com/wp-content/uploads/2022/03/Musgo-sintetico-artificial.1jpg.jpg",
+            "name": "Musgo sintetico artificial.1jpg",
+            "alt": "Musgo sintético artificial.1jpg"
+        }
+    ],
+    "attributes": [],
+    "variations": [],
+    "related_ids": [
+        21216,
+        17348,
+        21234,
+        17351,
+        17362
+    ],
+    "meta_data": [
+        {
+            "id": 403646,
+            "key": "_espana_price",
+            "value": "28.8"
+        },
+        {
+            "id": 409442,
+            "key": "_francia_price",
+            "value": "28.8"
+        },
+        {
+            "id": 420205,
+            "key": "_espana_sale_price",
+            "value": ""
+        },
+        {
+            "id": 420210,
+            "key": "_francia_sale_price",
+            "value": ""
+        },
+        {
+            "id": 421083,
+            "key": "_portugal_price",
+            "value": "28.8"
+        },
+        {
+            "id": 425579,
+            "key": "_portugal_sale_price",
+            "value": ""
+        },
+        {
+            "id": 426879,
+            "key": "_belgica_price",
+            "value": "28.8"
+        },
+        {
+            "id": 431375,
+            "key": "_belgica_sale_price",
+            "value": ""
+        },
+        {
+            "id": 432675,
+            "key": "_dinamarca_price",
+            "value": "28.8"
+        },
+        {
+            "id": 437171,
+            "key": "_dinamarca_sale_price",
+            "value": ""
+        },
+        {
+            "id": 438471,
+            "key": "_irlanda_price",
+            "value": "28.8"
+        },
+        {
+            "id": 442967,
+            "key": "_irlanda_sale_price",
+            "value": ""
+        },
+        {
+            "id": 586486,
+            "key": "_yoast_wpseo_content_score",
+            "value": "90"
+        }
+    ],
+    "stock_status": "instock",
+    "acf": {
+        "stock_local": "",
+        "barcode": "",
+        "product_coupon": false,
+        "proxima_entrada_de_stock": "",
+        "aditional_pricing": [ 
+            {
+                "tipo_de_precio": "costo",
+                "value": "19,20"
+            }
+        ],
+        "container": false,
+        "stock_proveedor": "224"
+    }
+}

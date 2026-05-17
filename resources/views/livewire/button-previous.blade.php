@@ -1,0 +1,1 @@
+<a href="{{ url()->previous() }}" class="btn btn-light btn-sm ml-1 btn-size">Atras <i class="fa fa-arrow-circle-left"></i></a>
